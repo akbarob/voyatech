@@ -1,0 +1,16 @@
+{
+  "name": "voya (Next.js)",
+  "install": "yarn install --frozen-lockfile",
+  "terminals": [
+    {
+      "name": "next-dev",
+      "command": "yarn dev"
+    }
+  ],
+  "ports": [
+    {
+      "name": "next-dev",
+      "port": 3000
+    }
+  ]
+}
